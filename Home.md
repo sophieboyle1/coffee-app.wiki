@@ -15,5 +15,34 @@ The Hero Image section is the first thing users see when they visit the Mr.Bean 
 
 ![homepage2](https://github.com/sophieboyle1/coffee-app/assets/74831428/f206cf33-0eb5-4712-838f-2f71e3c3b529)
 
+<b>Bean Rewards Program>/b>
+The "Bean Rewards Program" is a loyalty program that rewards customers for their patronage. Key details include:
+
+* Loyalty Points: Customers earn 2 Bean Points for every coffee purchased.
+
+* Redeem for a Free Coffee: Once customers accumulate 12 Bean Points (equivalent to 6 coffees), they can claim a complimentary coffee of their choice.
+
+* How It Works: The Wiki explains how customers can participate in the rewards program, including how to request a rewards card and collect stamps.
+
+![homepage3](https://github.com/sophieboyle1/coffee-app/assets/74831428/94abe1ee-24c3-40da-a4f8-0c68dd8d8aae)
+
+<b>About Section</b>
+
+* Coffee Artistry: Mr.Bean's baristas are described as coffee artisans dedicated to perfecting each cup.
+
+* Coffee Bean Selection: The shop carefully selects coffee beans for quality and flavor.
+
+* Exploring Coffee: Users are encouraged to explore the world of coffee with Mr.Bean
+
+![homepage4](https://github.com/sophieboyle1/coffee-app/assets/74831428/8a5b551e-8ee7-4683-9b91-f84c0f6b4f42)
+
+<b>Footer</b>
+
+* The footer is implemented on every page of the site, it contains the:
+
+* Contact Information Section
+
+* Social Media and Logo Section with links.
+![footer](https://github.com/sophieboyle1/coffee-app/assets/74831428/54855d16-7e04-4a2d-a337-c89e6f8bb5e1)
 
 
