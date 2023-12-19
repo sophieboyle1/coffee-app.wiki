@@ -10,3 +10,10 @@ Modifying Coffee Items
 * Preview Image: When editing, users can see a preview of the coffee item's image to ensure the changes reflect their expectations.
 
 * Update and Save: After making changes, users can update and save the modified coffee item. The updated information will be reflected throughout the application.
+
+<b>Delete Coffee</b>
+
+Selecting Coffee for Deletion
+* Once in the Delete Coffee section, users can perform the following action
+
+* Select Coffee: Users can browse and select the coffee item(s) they wish to delete from the database. The system provides a list of available coffee items for easy selection
