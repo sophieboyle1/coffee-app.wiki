@@ -4,17 +4,17 @@ Access the "Add Your Favourite Coffee" section on the Mr.Bean website.
 
 Fill in the required coffee details in the provided form fields:
 
-Coffee Name: Enter the name of the coffee.
+* Coffee Name: Enter the name of the coffee.
 
-Coffee Image URL: Provide a URL to an image representing the coffee.
+* Coffee Image URL: Provide a URL to an image representing the coffee.
 
-Coffee Description: Write a brief description of the coffee's characteristics and flavor.
+* Coffee Description: Write a brief description of the coffee's characteristics and flavor.
 
-Origin: Specify the coffee's place of origin.
+* Origin: Specify the coffee's place of origin.
 
-Roast: Indicate the roast level of the coffee.
+* Roast: Indicate the roast level of the coffee.
 
-Click the "Add Coffee" button to submit your coffee details.
+* Click the "Add Coffee" button to submit your coffee details.
 
 Upon successful submission, the coffee information is sent to the server, and the coffee is added to the Mr.Bean coffee database.
 
