@@ -15,7 +15,7 @@ The Hero Image section is the first thing users see when they visit the Mr.Bean 
 
 ![homepage2](https://github.com/sophieboyle1/coffee-app/assets/74831428/f206cf33-0eb5-4712-838f-2f71e3c3b529)
 
-<b>Bean Rewards Program>/b>
+<b>Bean Rewards Program</b>
 The "Bean Rewards Program" is a loyalty program that rewards customers for their patronage. Key details include:
 
 * Loyalty Points: Customers earn 2 Bean Points for every coffee purchased.
