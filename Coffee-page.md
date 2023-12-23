@@ -14,3 +14,5 @@ The Coffee Page allows users to browse through various coffee options, each pres
 
 <b>Image Display Issue
 * Note: At the time of writing this Wiki page, there is a known issue related to the display of coffee images. Despite valid image URLs being provided, there may be difficulties in displaying the images correctly on the Coffee Page
+
+![Screen Shot 2023-12-23 at 1 14 12 AM](https://github.com/sophieboyle1/coffee-app/assets/74831428/f79f1351-1641-41ae-a5d6-7ca230397f5c)
